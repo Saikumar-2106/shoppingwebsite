@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">jevelin<sup class="shop">shop</sup></div>
+        <nav class="navbar">
+            <a href="#Home">Home</a>
+            <a href="#Categories">Categories</a>
+            <a href="#Products">Products</a>
+            <a href="#Subscribe">Subscribe</a>
+            <a href="#Partners">Partners</a>
+            <a href="#Shop">Shop</a>
+            <a href="#Shipment">Shipment</a>
+        </nav>
+        <div class="icon-bar">
+            <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="badge">0</span>
+            </div>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+        </div>
+    </header>
+    <section class="herosbox container-fluid p-0 " id="Home">
+        <div id="carouselExampleCaptions" class="carousel slide " data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.pexels.com/photos/7957745/pexels-photo-7957745.jpeg" height="500px"
+                        class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+
+                        <p>Dresses are stylish and comfortable outfits designed for every occasion, combining elegance,
+                            modern trends, and perfect fits to enhance your look effortlessly.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.pexels.com/photos/6068969/pexels-photo-6068969.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                        height="500px" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <p>Discover a wide range of stylish dresses designed for casual, party, and festive occasions.
+                        </p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.pexels.com/photos/6347967/pexels-photo-6347967.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                        height="500px" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <p>Trendy designs and elegant patterns that enhance your style and confidence every day.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <section class="Categories" id="Categories">
+        <div class="clothes-box">
+            <div class="clothes">
+                <a href="clothes.html">
+                    <h2>Clothings <span class="no">5</span></h2>
+                </a>
+            </div>
+            <div class="Accessors">
+                <a href="clothes.html">
+                    <h2>Accessors <span class="no">5</span></h2>
+                </a>
+            </div>
+        </div>
+        <div class="time-box">
+            <div class="sale-timer">
+                <h2 class="big">Big Clothes Sale</h2>
+                <p>Hurry up! Sale ends in:&nbsp; 02 &nbsp; Days </p>
+                <div class="shp">
+                    <a href="#shop" class="shop-btn">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="products-section" id="Products">
+        <h2>Check out what's new</h2>
+        <p class="subtitle">Latest of the trends we have to offer</p>
+        <div class="filters">
+            <button class="active">All</button>
+            <button>Accessories</button>
+            <button>Clothing</button>
+            <button>Shirts</button>
+            <button>Shoes</button>
+            <button>Shorts</button>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+
+                <img src="https://images.pexels.com/photos/6311652/pexels-photo-6311652.jpeg" alt="">
+                <h4>Havana shirt</h4>
+                <small>CLOTHING, SHIRTS</small>
+                <p class="price"><span class="old">RS 349</span> RS 499</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg" alt="">
+                <h4>Striped watch</h4>
+                <small>ACCESSORIES</small>
+                <p class="price">RS 999</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/46710/pexels-photo-46710.jpeg" alt="">
+                <h4>Black glasses</h4>
+                <small>ACCESSORIES</small>
+                <p class="price">RS 199</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/374705/pexels-photo-374705.jpeg" alt="">
+                <h4>Simple hat</h4>
+                <small>ACCESSORIES</small>
+                <p class="price">RS 99</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/292999/pexels-photo-292999.jpeg" alt="">
+                <h4>Season shoes</h4>
+                <small>SHOES</small>
+                <p class="price">RS 499</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg" alt="">
+                <h4>Fantasy t-shirt</h4>
+                <small>CLOTHING, SHIRTS</small>
+                <p class="price">RS 399</p>
+            </div>
+            <div class="product-card">
+
+                <img src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg" alt="">
+                <h4>Fantasy pants</h4>
+                <small>CLOTHING, SHORTS</small>
+                <p class="price"><span class="old">RS 799</span>RS 699</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1124466/pexels-photo-1124466.jpeg" alt="">
+                <h4>Shoulder bag</h4>
+                <small>ACCESSORIES</small>
+                <p class="price">RS 249</p>
+            </div>
+        </div>
+    </section>
+    <section class="Subscribe" id="Subscribe">
+        <div class="Subscribe-content">
+            <h1>Subscribe to get discount <br> coupons & new offers!</h1>
+            <p>Subscribe to our newsletter to get the latest updates on new arrivals, exclusive offers, and special
+                discounts.</p>
+            <div class="subscribe">
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+            <div class="social">
+                <span>Follow us on</span>
+                <div class="icons">
+                    <a href="#">●</a>
+                    <a href="#">●</a>
+                    <a href="#">●</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="brand-box">
+        <marquee direction="left" scrollamount="4" loop="infinite" scrollamount="8">
+            <div class="marq">
+                <div class="brand">
+                    <img src="https://yt3.googleusercontent.com/deVGsnw1m-xUQAFucOPV5eB63NdL4K1RjQytMgDZ2hcKDww_jgzdZv2SNk40Kiz7DTlx3MoGPg=s900-c-k-c0x00ffffff-no-rj"
+                        alt="SHI">
+                </div>
+                <div class="brand">
+                    <img src="https://cdn.cookielaw.org/logos/396992c7-1022-4c36-82e8-f180e6324448/0196f248-6fbc-79b9-9406-ed469b98d263/93529cb0-324c-41df-8473-e582e23719d6/FI3618_Zudio_Beauty_Logo_Adapts_20x10in_copy.jpg"
+                        alt="Musclebase">
+                </div>
+                <div class="brand">
+                    <img src="https://cdn.worldvectorlogo.com/logos/denim-2.svg" alt="SHI">
+                </div>
+                <div class="brand">
+                    <img src="https://images.seeklogo.com/logo-png/35/1/zara-logo-png_seeklogo-351594.png"
+                        alt="BalloonBear">
+                </div>
+                <div class="brand">
+                    <img src="https://cdn.octopix.in/uploads/company-logo/2018/02/05/twills-xLOsVcO8kcTmgaJqs1eVYDeCaXroQzwDq3st4fVmIyTHRn1iVYlAOUtMQzUTwBgunyZmpFh5zB02FBef-350x350.jpg"
+                        alt="Beauty">
+                </div>
+                <div class="brand">
+                    <img src="https://www.logoai.com/uploads/output/2023/05/20/f37ab98519b881bfe0606a86066233cf.jpg"
+                        alt="SHI">
+                </div>
+                <div class="brand">
+                    <img src="https://thumbs.dreamstime.com/b/web-192037111.jpg" alt="SHI">
+                </div>
+                <div class="brand">
+                    <img src="https://static.vecteezy.com/system/resources/previews/023/869/032/non_2x/fila-logo-brand-symbol-design-clothes-fashion-illustration-free-vector.jpg"
+                        alt="SHI">
+                </div>
+                <div class="brand">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2024/3/405979481/PR/EI/QD/217623307/raymond-clothing.jpg"
+                        alt="SHI">
+                </div>
+                <div class="brand">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJfXY5Tt7PgsaZWsm4Zin-u_3tJrLPnR5WBQ&s"
+                        alt="SHI">
+                </div>
+                <div class="brand">
+                    <img src="https://images.seeklogo.com/logo-png/12/1/siyarams-logo-png_seeklogo-127320.png"
+                        alt="SHI">
+                </div>
+            </div>
+        </marquee>
+    </section>
+    <section class="info-section">
+        <div class="info-card">
+            <h3>Payment method</h3>
+            <p>Our payment transaction system is designed to provide a fast, secure, and reliable checkout experience.
+                We support multiple payment methods including credit/debit cards, UPI, net banking, and wallets. All
+                transactions are encrypted and processed through trusted payment gateways to ensure the safety of user
+                data and prevent unauthorized access.</p>
+            <div class="payments">
+                <span>VISA</span>
+                <span>MasterCard</span>
+                <span>Rupee</span>
+                <span>UPI</span>
+            </div>
+        </div>
+        <div class="info-card">
+            <h3>Shipment and delivery</h3>
+            <p>Shipment and delivery refer to the process of packing, dispatching, transporting, and delivering products
+                from the seller to the customer. Our shipment process ensures that orders are handled with care and
+                delivered safely within the promised time frame. We work with trusted logistics partners to provide
+                reliable and timely delivery services.</p>
+            <ul>
+                <li>Free delivery over $50</li>
+                <li>Worldwide shipping</li>
+            </ul>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <h2>jevelin</h2>
+            <p>Jevelin is a modern, flexible, and highly customizable WordPress theme designed to create
+                professional and visually appealing websites. It is suitable for a wide range of purposes including
+                business websites, portfolios, blogs, eCommerce stores, and creative projects. Jevelin offers a
+                clean design, smooth performance, and a user-friendly experience.</p>
+        </div>
+        <div class="cpy">
+            <h3>&copy; &nbsp; 2026 copy rights reserved </h3>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+</body>
+</html>
